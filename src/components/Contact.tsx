@@ -126,7 +126,7 @@ export function Contact() {
                     LinkedIn
                   </p>
                   <p className="text-sm font-medium text-zinc-100">
-                    in/nagamanikanta-751b303ba
+                    in/n-nagamanikanta-751b303ba
                   </p>
                 </div>
               </div>

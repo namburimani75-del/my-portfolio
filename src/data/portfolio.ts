@@ -92,7 +92,7 @@ export const PERSONAL_INFO: PersonalInfo = {
   resumeFileName: 'Naga_Manikanta_Namburi_Resume.pdf',
   links: {
     github: 'https://github.com/namburimani75-del',
-    linkedin: 'https://www.linkedin.com/in/nagamanikanta-751b303ba/',
+    linkedin: 'https://www.linkedin.com/in/n-nagamanikanta-751b303ba/',
   },
 }
 
